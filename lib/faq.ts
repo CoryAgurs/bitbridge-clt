@@ -4,12 +4,12 @@ import { site, siteUrl } from "@/lib/site";
 export const faqs = [
   {
     question: "How does the free workflow audit work?",
-    answer: `We spend 20 minutes mapping where your team loses time — missed calls, quote follow-up, scheduling — and you keep the findings either way. Call ${site.phone.display} to book.`,
+    answer: `We spend 20 minutes mapping where your team loses time — missed calls, quote follow-up, scheduling — and you keep the findings either way. Pick a time at ${siteUrl}/book or call ${site.phone.display}.`,
   },
   {
     question: "Do I need to already have AI tools or infrastructure?",
     answer:
-      "No. Most of our clients start with none. We handle the technical setup end to end.",
+      "No. Most small businesses start with none. We handle the technical setup end to end.",
   },
   {
     question: "Will this replace my team?",

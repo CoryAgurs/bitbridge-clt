@@ -22,7 +22,7 @@ export const atAGlance = [
   {
     label: "Services",
     value:
-      "Free 20-minute workflow audits, secure automation builds, and ongoing support retainers",
+      "Free 20-minute workflow audits, $499 Missed-Lead Audits, secure automation builds, and ongoing support retainers",
   },
   {
     label: "Focus",

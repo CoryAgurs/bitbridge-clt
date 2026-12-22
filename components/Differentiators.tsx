@@ -73,7 +73,7 @@ export function Differentiators() {
               </p>
               <div className="mt-5 space-y-4 text-base leading-7 text-paper/80">
                 <p>
-                  I spent 20+ years in customer service and operations
+                  I spent 25+ years in call centers and customer care
                   leadership, so I know exactly what busywork costs a team.
                   Today I&apos;m a full-stack developer and an early AI
                   practitioner. In {founder.book.year} I co-authored{" "}

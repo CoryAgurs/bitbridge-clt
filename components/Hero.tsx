@@ -23,7 +23,7 @@ export function Hero() {
             already use. No rip-and-replace, no six-month rollout, no jargon.
           </p>
           <div className="mt-8 flex flex-col items-stretch gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
-            <AuditButton variant="onDark">Get a Free Workflow Audit</AuditButton>
+            <AuditButton variant="onDark">Book a free audit</AuditButton>
             <CallLink variant="onDark" />
             <a
               href="#process"

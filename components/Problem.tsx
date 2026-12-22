@@ -45,7 +45,7 @@ export function Problem() {
           None of this needs a new hire. It needs the right system.
         </p>
         <div className="mt-8 flex flex-col items-stretch gap-4 sm:flex-row sm:items-center sm:gap-6">
-          <AuditButton>Get a Free Workflow Audit</AuditButton>
+          <AuditButton>Book a free audit</AuditButton>
           <CallLink />
         </div>
       </Container>

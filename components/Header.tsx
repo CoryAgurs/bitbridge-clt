@@ -58,15 +58,18 @@ export function Header() {
             </a>
           ) : null}
           <AuditButton variant="onDark" className="w-auto whitespace-nowrap">
-            Get a Free Workflow Audit
+            Book a free audit
           </AuditButton>
         </nav>
         <div className="flex items-center gap-1 lg:hidden">
+          <AuditButton variant="onDark" className="w-auto px-3! text-sm!">
+            Book
+          </AuditButton>
           {phoneHref ? (
             <a
               href={phoneHref}
               aria-label={`Call ${site.name} at ${site.phone.display}`}
-              className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-md text-copper"
+              className="hidden min-h-11 min-w-11 items-center justify-center rounded-md text-copper min-[375px]:inline-flex"
             >
               <PhoneIcon className="h-6 w-6" />
             </a>
@@ -128,7 +131,7 @@ export function Header() {
               </a>
             ) : null}
             <AuditButton variant="onDark" className="mt-3 w-full">
-              Get a Free Workflow Audit
+              Book a free audit
             </AuditButton>
           </Container>
         </div>

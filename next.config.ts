@@ -2,9 +2,10 @@ import type { NextConfig } from "next";
 
 const isDev = process.env.NODE_ENV !== "production";
 
-const contentSecurityPolicy = [
+// Third-party origins are allowed only on the page that needs them.
+const buildCsp = (scriptSrc = "", extra: string[] = []) => [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}${scriptSrc}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob:",
   "font-src 'self'",
@@ -14,7 +15,15 @@ const contentSecurityPolicy = [
   "form-action 'self'",
   "frame-ancestors 'none'",
   "upgrade-insecure-requests",
+  ...extra,
 ].join("; ");
+
+const contentSecurityPolicy = buildCsp();
+
+// /book embeds the Cal.com calendar: one script and one iframe origin pair.
+const bookingCsp = buildCsp(" https://app.cal.com", [
+  "frame-src https://app.cal.com https://cal.com",
+]);
 
 const securityHeaders = [
   { key: "Content-Security-Policy", value: contentSecurityPolicy },
@@ -43,6 +52,11 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         headers: securityHeaders,
+      },
+      {
+        // The last matching rule wins, so this replaces the policy above.
+        source: "/book",
+        headers: [{ key: "Content-Security-Policy", value: bookingCsp }],
       },
     ];
   },

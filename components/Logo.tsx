@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/lib/site";
 
 type LogoProps = {
@@ -10,7 +11,7 @@ export function Logo({ inverted = false, className = "" }: LogoProps) {
   const word = inverted ? "text-paper" : "text-navy";
 
   return (
-    <a href="#top" className={`inline-flex items-center gap-2 ${className}`}>
+    <Link href="/" className={`inline-flex items-center gap-2 ${className}`}>
       <svg
         viewBox="0 0 32 32"
         className={`h-8 w-8 shrink-0 ${mark}`}
@@ -27,9 +28,9 @@ export function Logo({ inverted = false, className = "" }: LogoProps) {
           strokeLinecap="round"
         />
       </svg>
-      <span className={`font-serif text-lg font-semibold tracking-tight ${word}`}>
+      <span className={`whitespace-nowrap font-serif text-lg font-semibold tracking-tight ${word}`}>
         {site.name}
       </span>
-    </a>
+    </Link>
   );
 }

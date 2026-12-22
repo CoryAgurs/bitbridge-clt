@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Container } from "@/components/Container";
 import { Logo } from "@/components/Logo";
 import { navLinks, site } from "@/lib/site";
@@ -85,6 +86,11 @@ export function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <Link href="/privacy" className="text-sm font-medium text-paper/80 hover:text-paper">
+                  Privacy
+                </Link>
+              </li>
             </ul>
           </nav>
         </div>

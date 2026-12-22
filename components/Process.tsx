@@ -3,7 +3,7 @@ import { Container } from "@/components/Container";
 const steps = [
   {
     title: "Free Workflow Audit",
-    body: "We spend 20–30 minutes mapping where your team is losing time. You get the findings either way.",
+    body: "We spend 20 minutes mapping where your team is losing time. You get the findings either way.",
   },
   {
     title: "The Plan",

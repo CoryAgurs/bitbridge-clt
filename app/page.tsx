@@ -5,7 +5,7 @@ import { FinalCta } from "@/components/FinalCta";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
-import { Onboarding } from "@/components/Onboarding";
+import { MissedCalls } from "@/components/MissedCalls";
 import { Pricing } from "@/components/Pricing";
 import { Problem } from "@/components/Problem";
 import { Process } from "@/components/Process";
@@ -19,13 +19,13 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Problem />
+        <MissedCalls />
         <Services />
-        <AtAGlance />
         <Differentiators />
         <Process />
-        <Onboarding />
         <Security />
         <Pricing />
+        <AtAGlance />
         <Faq />
         <FinalCta />
       </main>

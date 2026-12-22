@@ -22,6 +22,8 @@ ${securityLine}
 ## Services
 - Free Workflow Audit (20 minutes): maps where a team is losing time; the
   client gets the findings either way.
+- Missed-Lead Audit (${site.missedLeadAudit.price}, for home-service shops): an after-hours
+  test call, a timed website form test, and a one-page report.
 - Workflow Automation: AI-driven systems for missed-call capture, quote
   follow-ups, data entry, appointment scheduling, and document generation.
 - System Integration: connects AI into existing tools such as QuickBooks,
@@ -32,6 +34,7 @@ ${securityLine}
   systems.
 
 ## Pricing
+- Missed-Lead Audit: ${site.missedLeadAudit.price} flat.
 - Secure agent coverage: ${pricing.coverage}.
 - For comparison, one additional hire typically costs ${pricing.hire}.
 - Every engagement starts with the free 20-minute workflow audit.
@@ -53,13 +56,16 @@ small businesses (10-200 employees), primarily contractors and home-services
 trades, professional services, real estate, and local retail.
 
 ## Contact
+- Book a free audit: ${siteUrl}/book
 - Phone: ${site.phone.display}
 - Email: ${site.email}
 - Name: ${site.founder.name}, ${site.founder.role}
 - Website: ${siteUrl}
 
 ## Key pages
-- [Home](${siteUrl}/): services, process, security, FAQ, and free audit booking.
+- [Home](${siteUrl}/): services, process, pricing, security, and FAQ.
+- [Book](${siteUrl}/book): pick a time for the free 20-minute audit.
+- [Privacy](${siteUrl}/privacy): what is collected and who handles it.
 `;
 
 export function GET() {

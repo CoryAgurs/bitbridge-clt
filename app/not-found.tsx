@@ -17,8 +17,7 @@ export default function NotFound() {
             That page is not on this site.
           </h1>
           <p className="mt-4 text-base leading-7 text-muted">
-            The homepage is a single page. If you followed an old link, start
-            there.
+            If you followed an old link, start from the homepage.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
@@ -27,7 +26,7 @@ export default function NotFound() {
             >
               Back to homepage
             </Link>
-            <AuditButton>Get a Free Workflow Audit</AuditButton>
+            <AuditButton>Book a free audit</AuditButton>
           </div>
         </Container>
       </main>

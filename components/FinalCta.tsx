@@ -14,7 +14,7 @@ export function FinalCta() {
           just a clear look at where AI could save you time.
         </p>
         <div className="mt-8 flex flex-col items-stretch justify-center gap-4 sm:flex-row sm:items-center sm:gap-6">
-          <AuditButton variant="onDark">Get My Free Audit</AuditButton>
+          <AuditButton variant="onDark">Book a free audit</AuditButton>
           <CallLink variant="onDark" />
         </div>
       </Container>

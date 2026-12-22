@@ -34,6 +34,16 @@ export const site = {
   // Business line. Leave display empty to hide it everywhere.
   // e.g. { display: "(704) 555-0123", tel: "+17045550123" }
   phone: { display: "(980) 277-1970", tel: "+19802771970" },
+  // Rings the AI receptionist directly (Twilio number behind the phone agent).
+  demoPhone: { display: "(980) 575-1212", tel: "+19805751212" },
+  missedLeadAudit: {
+    price: "$499",
+    includes: [
+      "An after-hours test call to your business line",
+      "A test inquiry through your website form, timed until you reply",
+      "A one-page report with the results and what to fix",
+    ],
+  },
   instagram: {
     handle: "@bit.bridge",
     url: "https://www.instagram.com/bit.bridge/",
@@ -81,23 +91,12 @@ export const site = {
   // Meta, Open Graph, and Twitter description. Keep it within 130–155 characters.
   description:
     "BitBridge CLT builds secure AI automation for Charlotte small businesses: quote follow-up, scheduling, data entry. Free 20-min audit: (980) 277-1970.",
-  auditSubject: "Free Workflow Audit",
-  auditBody: `Hi BitBridge CLT,
-
-I'd like to book a free 20-minute workflow audit.
-
-Name:
-Company:
-What kind of busywork is eating your team's time:
-`,
 } as const;
 
-export const auditMailto = `mailto:${site.email}?subject=${encodeURIComponent(site.auditSubject)}&body=${encodeURIComponent(site.auditBody)}`;
-
 export const navLinks = [
-  { href: "#services", label: "Services" },
-  { href: "#process", label: "Process" },
-  { href: "#security", label: "Security" },
-  { href: "#faq", label: "FAQ" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#services", label: "Services" },
+  { href: "/#process", label: "Process" },
+  { href: "/#pricing", label: "Pricing" },
+  { href: "/#security", label: "Security" },
+  { href: "/#faq", label: "FAQ" },
 ] as const;
