@@ -1,28 +1,27 @@
 import { AuditButton } from "@/components/AuditButton";
 import { Container } from "@/components/Container";
-import { bookPath, missedLeadBookPath } from "@/lib/booking";
+import { bookPath } from "@/lib/booking";
 import { pricing } from "@/lib/facts";
-import { site } from "@/lib/site";
 
 const options = [
   {
-    name: "Workflow audit",
+    name: "Audit",
     price: "Free",
-    body: "20 minutes by phone. We map where your team loses time and you keep the findings either way.",
+    body: "20 minutes by phone. You keep the findings either way. Home-service shops can also ask for the free Missed-Lead Audit.",
     href: bookPath,
     action: "Book a free audit",
   },
   {
-    name: "Missed-Lead Audit",
-    price: site.missedLeadAudit.price,
-    body: "We test how your shop handles a new customer after hours and send you a one-page report.",
-    href: missedLeadBookPath,
-    action: "Ask about the audit",
+    name: "AI receptionist setup",
+    price: pricing.receptionistSetup,
+    body: "One-time price. We set up the AI that answers your missed and after-hours calls, takes messages, and books appointments. Monthly coverage is separate.",
+    href: bookPath,
+    action: "Talk about setup",
   },
   {
     name: "Secure agent coverage",
     price: pricing.coverage,
-    body: `We build, run, and support the system. One additional hire typically costs ${pricing.hire}.`,
+    body: `We run and support the system after setup. One additional hire typically costs ${pricing.hire}.`,
     href: bookPath,
     action: "Talk it through",
   },

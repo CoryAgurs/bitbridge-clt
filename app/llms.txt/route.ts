@@ -22,8 +22,10 @@ ${securityLine}
 ## Services
 - Free Workflow Audit (20 minutes): maps where a team is losing time; the
   client gets the findings either way.
-- Missed-Lead Audit (${site.missedLeadAudit.price}, for home-service shops): an after-hours
+- Missed-Lead Audit (free, for home-service shops): an after-hours
   test call, a timed website form test, and a one-page report.
+- AI Receptionist: answers missed and after-hours calls, takes messages, and
+  books appointments.
 - Workflow Automation: AI-driven systems for missed-call capture, quote
   follow-ups, data entry, appointment scheduling, and document generation.
 - System Integration: connects AI into existing tools such as QuickBooks,
@@ -34,7 +36,8 @@ ${securityLine}
   systems.
 
 ## Pricing
-- Missed-Lead Audit: ${site.missedLeadAudit.price} flat.
+- Missed-Lead Audit: free.
+- AI receptionist setup: ${pricing.receptionistSetup} one time, then monthly coverage.
 - Secure agent coverage: ${pricing.coverage}.
 - For comparison, one additional hire typically costs ${pricing.hire}.
 - Every engagement starts with the free 20-minute workflow audit.

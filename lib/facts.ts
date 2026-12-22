@@ -3,6 +3,7 @@ import { site } from "@/lib/site";
 // Citable facts shown in the "At a glance" section and repeated in llms.txt.
 // Only add verified facts here; never testimonials, results, or logos that weren't earned.
 export const pricing = {
+  receptionistSetup: "$499",
   coverage: "$500–$2,000/month",
   hire: "$5,000+/month",
 };
@@ -22,7 +23,7 @@ export const atAGlance = [
   {
     label: "Services",
     value:
-      "Free 20-minute workflow audits, $499 Missed-Lead Audits, secure automation builds, and ongoing support retainers",
+      "Free 20-minute workflow audits, free Missed-Lead Audits for home-service shops, AI receptionist setup, secure automation builds, and ongoing support retainers",
   },
   {
     label: "Focus",
@@ -31,7 +32,7 @@ export const atAGlance = [
   },
   {
     label: "Pricing",
-    value: `Secure agent coverage runs ${pricing.coverage}, versus ${pricing.hire} for one additional hire`,
+    value: `AI receptionist setup is ${pricing.receptionistSetup} one time. Secure agent coverage runs ${pricing.coverage}, versus ${pricing.hire} for one additional hire`,
   },
   {
     label: "Contact",

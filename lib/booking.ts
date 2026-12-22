@@ -1,5 +1,3 @@
-import { site } from "@/lib/site";
-
 // Bookings go to this Cal.com event. The lead enters their phone number and Cory calls them.
 export const calLink = "cory-q0fpq9/ai-audit";
 export const calUrl = `https://cal.com/${calLink}`;
@@ -40,7 +38,7 @@ export function notesFromSearch(search: string) {
   const lines: string[] = [];
 
   if (params.get("topic") === "missed-lead-audit") {
-    lines.push(`Interested in the ${site.missedLeadAudit.price} Missed-Lead Audit.`);
+    lines.push("Interested in the free Missed-Lead Audit.");
   }
 
   if (["missed", "rate", "value"].every((key) => params.get(key))) {

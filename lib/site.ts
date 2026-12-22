@@ -37,7 +37,7 @@ export const site = {
   // Rings the AI receptionist directly (Twilio number behind the phone agent).
   demoPhone: { display: "(980) 575-1212", tel: "+19805751212" },
   missedLeadAudit: {
-    price: "$499",
+    price: "Free",
     includes: [
       "An after-hours test call to your business line",
       "A test inquiry through your website form, timed until you reply",

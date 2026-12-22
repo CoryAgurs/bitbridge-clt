@@ -3,6 +3,7 @@ import { PhoneIcon } from "@/components/CallLink";
 import { Container } from "@/components/Container";
 import { MissedCallCalculator } from "@/components/MissedCallCalculator";
 import { missedLeadBookPath } from "@/lib/booking";
+import { pricing } from "@/lib/facts";
 import { site } from "@/lib/site";
 
 export function MissedCalls() {
@@ -32,13 +33,13 @@ export function MissedCalls() {
             </ul>
             <div className="mt-6 flex flex-col items-stretch gap-4 sm:flex-row sm:items-center sm:gap-6">
               <AuditButton href={missedLeadBookPath}>
-                Ask about the audit
+                Get the free audit
               </AuditButton>
               <p className="text-base text-muted">
                 <span className="font-serif text-2xl font-semibold text-navy">
                   {missedLeadAudit.price}
                 </span>{" "}
-                flat price
+                for home-service shops
               </p>
             </div>
           </div>
@@ -49,6 +50,13 @@ export function MissedCalls() {
             <p className="mt-2 text-base leading-7 text-muted">
               Call it like a customer would. This is the assistant that answers
               when Cory can&apos;t. It takes messages and books appointments.
+            </p>
+            <p className="mt-3 text-base leading-7 text-muted">
+              <span className="font-semibold text-navy">
+                {pricing.receptionistSetup} one-time setup
+              </span>{" "}
+              to put one on your line, then coverage at{" "}
+              {pricing.coverage}.
             </p>
             <a
               href={`tel:${demoPhone.tel}`}
