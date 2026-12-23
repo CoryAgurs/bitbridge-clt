@@ -52,6 +52,7 @@ export const site = {
   founder: {
     name: "Cory Agurs",
     role: "Founder",
+    experience: "25+ years in call center leadership",
     photo: "/cory-agurs.jpg",
     certification: { name: "CompTIA Security+", year: 2021 },
     book: {

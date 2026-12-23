@@ -51,7 +51,8 @@ export default function BookPage() {
                     20 minutes by phone with {founder.name}
                   </span>
                   <br />
-                  {founder.role}, {founder.certification.name} certified
+                  {founder.role}, {founder.experience},{" "}
+                  {founder.certification.name} certified
                 </p>
               </div>
             </div>

@@ -18,7 +18,7 @@ export const atAGlance = [
   },
   {
     label: "Founder",
-    value: `${site.founder.name}, ${site.founder.certification.name} certified`,
+    value: `${site.founder.name}, ${site.founder.experience}, ${site.founder.certification.name} certified`,
   },
   {
     label: "Services",
