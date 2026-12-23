@@ -73,8 +73,14 @@ export function Differentiators() {
               </p>
               <div className="mt-5 space-y-4 text-base leading-7 text-paper/80">
                 <p>
-                  I spent 25+ years in call centers and customer care
-                  leadership, so I know exactly what busywork costs a team.
+                  I&apos;ve spent 25+ years in call centers. I&apos;d start on
+                  the phones and end up leading the team: team lead,
+                  supervisor, sometimes manager. The biggest pain point I saw
+                  was follow-up. A customer wanted to know something, and
+                  nobody got back to them. That&apos;s the problem I started
+                  BitBridge to solve.
+                </p>
+                <p>
                   Today I&apos;m a full-stack developer and an early AI
                   practitioner. In {founder.book.year} I co-authored{" "}
                   <a

@@ -4,14 +4,14 @@ import { Container } from "@/components/Container";
 
 const pains = [
   {
+    title: "The follow-up that never happens",
+    body: "A customer leaves a message and hears nothing back. So they call again, or they call someone else.",
+    icon: MailIcon,
+  },
+  {
     title: "The copy-paste tax",
     body: "Someone on your team retypes the same data into three different systems, every single day.",
     icon: ClipboardIcon,
-  },
-  {
-    title: "The follow-up that never happens",
-    body: "Leads and quotes go cold because nobody has time to send the fifth follow-up email.",
-    icon: MailIcon,
   },
   {
     title: "The report nobody has time to build",
@@ -27,6 +27,11 @@ export function Problem() {
         <h2 className="font-serif text-3xl font-semibold tracking-tight text-navy sm:text-4xl">
           Sound familiar?
         </h2>
+        <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
+          Most customers who call just want to know something. When is someone
+          coming? What&apos;s the status? Did you get my message? What about my
+          bill? The trouble starts when nobody gets back to them.
+        </p>
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {pains.map((pain) => (
             <li
